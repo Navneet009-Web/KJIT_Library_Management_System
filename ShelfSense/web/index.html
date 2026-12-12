@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shelf Sense - Smart Library Management System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><h1>Shelf<span>Sense</span></h1><p>Smart Library Management System KRISTU JAYANTI</p>
+<nav id="nav" hidden><span id="who"></span><button id="logout" class="ghost">Log out</button></nav></header>
+
+<!-- PHASE 3: registration & login forms -->
+<main id="authView" class="auth">
+ <div class="tabs"><button id="tLogin" class="on">Log in</button><button id="tReg">Register</button></div>
+ <form id="loginForm" novalidate>
+  <label>Username<input id="lu" autocomplete="username"></label>
+  <label>Password<input id="lp" type="password" autocomplete="current-password"></label>
+  <button class="primary">Log in</button><p class="msg" id="lm"></p>
+  <p class="hint">Librarian: admin / Admin@123<br>Student: student1 / Student@123</p>
+ </form>
+ <form id="regForm" novalidate hidden>
+  <p class="hint">Student registration. Librarian accounts are created by the college.</p>
+  <label>Username<input id="ru"></label>
+  <label>Password<input id="rp" type="password"></label>
+  <label>Confirm password<input id="rc" type="password"></label>
+  <label>Course<select id="rr"><option>MCA Student</option><option>MSc Student</option></select></label>
+  <button class="primary">Create account</button><p class="msg" id="rm"></p>
+ </form>
+</main>
+
+<!-- PHASE 4: dashboard (needs login; content depends on role) -->
+<main id="dash" hidden>
+ <section class="stats" id="stats"></section>
+
+ <section id="libPanel" hidden>
+  <h2>Issue a book</h2>
+  <form id="issueForm" class="inline">
+   <label>Student<select id="isStu"></select></label>
+   <label>Book (available only)<select id="isBook"></select></label>
+   <label>Issue for<select id="isDays"><option value="7">7 days</option><option value="14" selected>14 days</option><option value="21">21 days</option></select></label>
+   <button class="primary">Issue book</button>
+  </form>
+  <p class="msg" id="im"></p>
+  <h2>Books currently issued</h2>
+  <p class="hint">Fine rule: &#8377;10 per day for each overdue book.</p>
+  <div id="libLoans" class="tablewrap"></div>
+  <h2>Returned books history</h2><div id="libHist" class="tablewrap"></div>
+  <details><summary>Add a new book to the library</summary>
+   <form id="addForm" class="inline">
+    <label>Title<input id="abT"></label><label>Author<input id="abA"></label>
+    <label>Subject<input id="abS"></label>
+    <label>Course<select id="abC"><option>MCA</option><option>MSc</option></select></label>
+    <label>Copies<input id="abN" type="number" min="1" max="20" value="3"></label>
+    <button class="primary">Add book</button>
+   </form><p class="msg" id="am"></p>
+  </details>
+  <details><summary>Removed books (old editions)</summary>
+   <p class="hint">Books removed from the library are hidden from the catalogue. Restore one if it was removed by mistake.</p>
+   <div id="removedList"></div>
+  </details>
+  <details><summary>Demo tools (for presentation)</summary>
+   <p class="hint">Move the calendar forward to show how "days issued", "overdue" and the fine change.</p>
+   <button id="plus1" class="ghost">+1 day</button> <button id="plus7" class="ghost">+7 days</button>
+   <button id="resetDay" class="ghost">Back to today</button> <span id="today"></span>
+  </details>
+  <details><summary>Loan records (JSON)</summary><pre id="jsonView"></pre></details>
+ </section>
+
+ <section id="stuPanel" hidden>
+  <h2>My issued books</h2><div id="myLoans" class="tablewrap"></div>
+  <h2>My returned books</h2><div id="myHist" class="tablewrap"></div>
+ </section>
+
+ <section>
+  <h2>Library catalogue</h2>
+  <div class="bar">
+   <input id="q" placeholder="Search title, author or subject">
+   <select id="fs"><option value="">All subjects</option></select>
+   <select id="fc"><option value="">MCA + MSc</option><option>MCA</option><option>MSc</option></select>
+  </div>
+  <p class="hint" id="catHint"></p>
+  <div id="books" class="grid"></div>
+ </section>
+</main>
+<div id="toast"></div>
+<script src="app.js"></script>
+</body></html>

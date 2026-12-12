@@ -1,0 +1,5 @@
+[
+ {"username":"admin","password":"Admin@123","role":"Librarian"},
+ {"username":"student1","password":"Student@123","role":"MCA Student"},
+ {"username":"student2","password":"Student@123","role":"MSc Student"}
+]

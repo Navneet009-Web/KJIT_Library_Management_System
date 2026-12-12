@@ -1,0 +1,983 @@
+[
+ {
+  "id": 1,
+  "title": "Java: The Complete Reference",
+  "author": "Herbert Schildt",
+  "subject": "Java",
+  "course": "MCA",
+  "image": "images/1.jpg",
+  "copies": 6
+ },
+ {
+  "id": 2,
+  "title": "Head First Java",
+  "author": "Kathy Sierra, Bert Bates",
+  "subject": "Java",
+  "course": "MCA",
+  "image": "images/2.jpg",
+  "copies": 5
+ },
+ {
+  "id": 3,
+  "title": "Effective Java",
+  "author": "Joshua Bloch",
+  "subject": "Java",
+  "course": "MCA",
+  "image": "images/3.jpg",
+  "copies": 4
+ },
+ {
+  "id": 4,
+  "title": "Core Java Volume I",
+  "author": "Cay Horstmann",
+  "subject": "Java",
+  "course": "MCA",
+  "image": "images/4.jpg",
+  "copies": 3
+ },
+ {
+  "id": 5,
+  "title": "Java Programming",
+  "author": "Joyce Farrell",
+  "subject": "Java",
+  "course": "MSc",
+  "image": "images/5.jpg",
+  "copies": 6
+ },
+ {
+  "id": 6,
+  "title": "Thinking in Java",
+  "author": "Bruce Eckel",
+  "subject": "Java",
+  "course": "MSc",
+  "image": "images/6.jpg",
+  "copies": 5
+ },
+ {
+  "id": 7,
+  "title": "Programming with Java",
+  "author": "E. Balagurusamy",
+  "subject": "Java",
+  "course": "MCA",
+  "image": "images/7.jpg",
+  "copies": 4
+ },
+ {
+  "id": 8,
+  "title": "Core Servlets and JavaServer Pages",
+  "author": "Marty Hall, Larry Brown",
+  "subject": "Advanced Java",
+  "course": "MCA",
+  "image": "images/8.jpg",
+  "copies": 3
+ },
+ {
+  "id": 9,
+  "title": "Head First Servlets and JSP",
+  "author": "Bryan Basham",
+  "subject": "Advanced Java",
+  "course": "MCA",
+  "image": "images/9.jpg",
+  "copies": 6
+ },
+ {
+  "id": 10,
+  "title": "Spring in Action",
+  "author": "Craig Walls",
+  "subject": "Advanced Java",
+  "course": "MCA",
+  "image": "images/10.jpg",
+  "copies": 5
+ },
+ {
+  "id": 11,
+  "title": "Java Persistence with Hibernate",
+  "author": "Christian Bauer",
+  "subject": "Advanced Java",
+  "course": "MSc",
+  "image": "images/11.jpg",
+  "copies": 4
+ },
+ {
+  "id": 12,
+  "title": "Java Network Programming",
+  "author": "Elliotte Rusty Harold",
+  "subject": "Advanced Java",
+  "course": "MSc",
+  "image": "images/12.jpg",
+  "copies": 3
+ },
+ {
+  "id": 13,
+  "title": "Python Crash Course",
+  "author": "Eric Matthes",
+  "subject": "Python",
+  "course": "MCA",
+  "image": "images/13.jpg",
+  "copies": 6
+ },
+ {
+  "id": 14,
+  "title": "Learning Python",
+  "author": "Mark Lutz",
+  "subject": "Python",
+  "course": "MSc",
+  "image": "images/14.jpg",
+  "copies": 5
+ },
+ {
+  "id": 15,
+  "title": "Fluent Python",
+  "author": "Luciano Ramalho",
+  "subject": "Python",
+  "course": "MSc",
+  "image": "images/15.jpg",
+  "copies": 4
+ },
+ {
+  "id": 16,
+  "title": "Automate the Boring Stuff with Python",
+  "author": "Al Sweigart",
+  "subject": "Python",
+  "course": "MCA",
+  "image": "images/16.jpg",
+  "copies": 3
+ },
+ {
+  "id": 17,
+  "title": "Python Cookbook",
+  "author": "David Beazley",
+  "subject": "Python",
+  "course": "MSc",
+  "image": "images/17.jpg",
+  "copies": 6
+ },
+ {
+  "id": 18,
+  "title": "Introduction to Computation and Programming Using Python",
+  "author": "John Guttag",
+  "subject": "Python",
+  "course": "MCA",
+  "image": "images/18.jpg",
+  "copies": 5
+ },
+ {
+  "id": 19,
+  "title": "Programming in C",
+  "author": "Stephen Kochan",
+  "subject": "C Programming",
+  "course": "MCA",
+  "image": "images/19.jpg",
+  "copies": 4
+ },
+ {
+  "id": 20,
+  "title": "Let Us C",
+  "author": "Yashavant Kanetkar",
+  "subject": "C Programming",
+  "course": "MCA",
+  "image": "images/20.jpg",
+  "copies": 3
+ },
+ {
+  "id": 21,
+  "title": "The C Programming Language",
+  "author": "Kernighan, Ritchie",
+  "subject": "C Programming",
+  "course": "MSc",
+  "image": "images/21.jpg",
+  "copies": 6
+ },
+ {
+  "id": 22,
+  "title": "Programming in ANSI C",
+  "author": "E. Balagurusamy",
+  "subject": "C Programming",
+  "course": "MCA",
+  "image": "images/22.jpg",
+  "copies": 5
+ },
+ {
+  "id": 23,
+  "title": "Pointers in C",
+  "author": "Yashavant Kanetkar",
+  "subject": "C Programming",
+  "course": "MSc",
+  "image": "images/23.jpg",
+  "copies": 4
+ },
+ {
+  "id": 24,
+  "title": "Let Us C++",
+  "author": "Yashavant Kanetkar",
+  "subject": "C++",
+  "course": "MCA",
+  "image": "images/24.jpg",
+  "copies": 3
+ },
+ {
+  "id": 25,
+  "title": "The C++ Programming Language",
+  "author": "Bjarne Stroustrup",
+  "subject": "C++",
+  "course": "MSc",
+  "image": "images/25.jpg",
+  "copies": 6
+ },
+ {
+  "id": 26,
+  "title": "Object-Oriented Programming in C++",
+  "author": "Robert Lafore",
+  "subject": "C++",
+  "course": "MCA",
+  "image": "images/26.jpg",
+  "copies": 5
+ },
+ {
+  "id": 27,
+  "title": "Effective C++",
+  "author": "Scott Meyers",
+  "subject": "C++",
+  "course": "MSc",
+  "image": "images/27.jpg",
+  "copies": 4
+ },
+ {
+  "id": 28,
+  "title": "C++ Primer",
+  "author": "Stanley Lippman",
+  "subject": "C++",
+  "course": "MSc",
+  "image": "images/28.jpg",
+  "copies": 3
+ },
+ {
+  "id": 29,
+  "title": "Data Structures Using C",
+  "author": "Reema Thareja",
+  "subject": "Data Structures",
+  "course": "MSc",
+  "image": "images/29.jpg",
+  "copies": 6
+ },
+ {
+  "id": 30,
+  "title": "Fundamentals of Data Structures",
+  "author": "Horowitz, Sahni",
+  "subject": "Data Structures",
+  "course": "MCA",
+  "image": "images/30.jpg",
+  "copies": 5
+ },
+ {
+  "id": 31,
+  "title": "Data Structures and Algorithms Made Easy",
+  "author": "Narasimha Karumanchi",
+  "subject": "Data Structures",
+  "course": "MCA",
+  "image": "images/31.jpg",
+  "copies": 4
+ },
+ {
+  "id": 32,
+  "title": "Data Structures and Algorithm Analysis in C++",
+  "author": "Mark Allen Weiss",
+  "subject": "Data Structures",
+  "course": "MSc",
+  "image": "images/32.jpg",
+  "copies": 3
+ },
+ {
+  "id": 33,
+  "title": "Schaum's Outline of Data Structures",
+  "author": "Seymour Lipschutz",
+  "subject": "Data Structures",
+  "course": "MCA",
+  "image": "images/33.jpg",
+  "copies": 6
+ },
+ {
+  "id": 34,
+  "title": "Introduction to Algorithms",
+  "author": "Cormen, Leiserson, Rivest, Stein",
+  "subject": "Algorithms",
+  "course": "MCA",
+  "image": "images/34.jpg",
+  "copies": 5
+ },
+ {
+  "id": 35,
+  "title": "Algorithm Design",
+  "author": "Kleinberg, Tardos",
+  "subject": "Algorithms",
+  "course": "MSc",
+  "image": "images/35.jpg",
+  "copies": 4
+ },
+ {
+  "id": 36,
+  "title": "Fundamentals of Computer Algorithms",
+  "author": "Horowitz, Sahni",
+  "subject": "Algorithms",
+  "course": "MCA",
+  "image": "images/36.jpg",
+  "copies": 3
+ },
+ {
+  "id": 37,
+  "title": "The Algorithm Design Manual",
+  "author": "Steven Skiena",
+  "subject": "Algorithms",
+  "course": "MSc",
+  "image": "images/37.jpg",
+  "copies": 6
+ },
+ {
+  "id": 38,
+  "title": "Algorithms",
+  "author": "Robert Sedgewick",
+  "subject": "Algorithms",
+  "course": "MSc",
+  "image": "images/38.jpg",
+  "copies": 5
+ },
+ {
+  "id": 39,
+  "title": "Database System Concepts",
+  "author": "Silberschatz, Korth, Sudarshan",
+  "subject": "DBMS",
+  "course": "MSc",
+  "image": "images/39.jpg",
+  "copies": 4
+ },
+ {
+  "id": 40,
+  "title": "Fundamentals of Database Systems",
+  "author": "Elmasri, Navathe",
+  "subject": "DBMS",
+  "course": "MCA",
+  "image": "images/40.jpg",
+  "copies": 3
+ },
+ {
+  "id": 41,
+  "title": "Database Management Systems",
+  "author": "Raghu Ramakrishnan",
+  "subject": "DBMS",
+  "course": "MCA",
+  "image": "images/41.jpg",
+  "copies": 6
+ },
+ {
+  "id": 42,
+  "title": "An Introduction to Database Systems",
+  "author": "C. J. Date",
+  "subject": "DBMS",
+  "course": "MSc",
+  "image": "images/42.jpg",
+  "copies": 5
+ },
+ {
+  "id": 43,
+  "title": "SQL: The Complete Reference",
+  "author": "James Groff",
+  "subject": "DBMS",
+  "course": "MCA",
+  "image": "images/43.jpg",
+  "copies": 4
+ },
+ {
+  "id": 44,
+  "title": "Learning SQL",
+  "author": "Alan Beaulieu",
+  "subject": "DBMS",
+  "course": "MCA",
+  "image": "images/44.jpg",
+  "copies": 3
+ },
+ {
+  "id": 45,
+  "title": "Operating System Concepts",
+  "author": "Silberschatz, Galvin, Gagne",
+  "subject": "Operating Systems",
+  "course": "MCA",
+  "image": "images/45.jpg",
+  "copies": 6
+ },
+ {
+  "id": 46,
+  "title": "Modern Operating Systems",
+  "author": "Andrew Tanenbaum",
+  "subject": "Operating Systems",
+  "course": "MSc",
+  "image": "images/46.jpg",
+  "copies": 5
+ },
+ {
+  "id": 47,
+  "title": "Operating Systems: Internals and Design Principles",
+  "author": "William Stallings",
+  "subject": "Operating Systems",
+  "course": "MSc",
+  "image": "images/47.jpg",
+  "copies": 4
+ },
+ {
+  "id": 48,
+  "title": "Unix Concepts and Applications",
+  "author": "Sumitabha Das",
+  "subject": "Operating Systems",
+  "course": "MCA",
+  "image": "images/48.jpg",
+  "copies": 3
+ },
+ {
+  "id": 49,
+  "title": "The Linux Command Line",
+  "author": "William Shotts",
+  "subject": "Operating Systems",
+  "course": "MCA",
+  "image": "images/49.jpg",
+  "copies": 6
+ },
+ {
+  "id": 50,
+  "title": "Computer Networks",
+  "author": "Andrew Tanenbaum",
+  "subject": "Computer Networks",
+  "course": "MSc",
+  "image": "images/50.jpg",
+  "copies": 5
+ },
+ {
+  "id": 51,
+  "title": "Data Communications and Networking",
+  "author": "Behrouz Forouzan",
+  "subject": "Computer Networks",
+  "course": "MCA",
+  "image": "images/51.jpg",
+  "copies": 4
+ },
+ {
+  "id": 52,
+  "title": "Computer Networking: A Top-Down Approach",
+  "author": "Kurose, Ross",
+  "subject": "Computer Networks",
+  "course": "MCA",
+  "image": "images/52.jpg",
+  "copies": 3
+ },
+ {
+  "id": 53,
+  "title": "TCP/IP Illustrated",
+  "author": "W. Richard Stevens",
+  "subject": "Computer Networks",
+  "course": "MSc",
+  "image": "images/53.jpg",
+  "copies": 6
+ },
+ {
+  "id": 54,
+  "title": "Cryptography and Network Security",
+  "author": "William Stallings",
+  "subject": "Network Security",
+  "course": "MSc",
+  "image": "images/54.jpg",
+  "copies": 5
+ },
+ {
+  "id": 55,
+  "title": "Network Security Essentials",
+  "author": "William Stallings",
+  "subject": "Network Security",
+  "course": "MCA",
+  "image": "images/55.jpg",
+  "copies": 4
+ },
+ {
+  "id": 56,
+  "title": "Computer Security: Principles and Practice",
+  "author": "Stallings, Brown",
+  "subject": "Network Security",
+  "course": "MSc",
+  "image": "images/56.jpg",
+  "copies": 3
+ },
+ {
+  "id": 57,
+  "title": "Web Technologies Black Book",
+  "author": "Kogent Learning",
+  "subject": "Web Technology",
+  "course": "MCA",
+  "image": "images/57.jpg",
+  "copies": 6
+ },
+ {
+  "id": 58,
+  "title": "Learning Web Design",
+  "author": "Jennifer Robbins",
+  "subject": "Web Technology",
+  "course": "MCA",
+  "image": "images/58.jpg",
+  "copies": 5
+ },
+ {
+  "id": 59,
+  "title": "HTML and CSS: Design and Build Websites",
+  "author": "Jon Duckett",
+  "subject": "Web Technology",
+  "course": "MCA",
+  "image": "images/59.jpg",
+  "copies": 4
+ },
+ {
+  "id": 60,
+  "title": "JavaScript and jQuery",
+  "author": "Jon Duckett",
+  "subject": "Web Technology",
+  "course": "MCA",
+  "image": "images/60.jpg",
+  "copies": 3
+ },
+ {
+  "id": 61,
+  "title": "Eloquent JavaScript",
+  "author": "Marijn Haverbeke",
+  "subject": "Web Technology",
+  "course": "MSc",
+  "image": "images/61.jpg",
+  "copies": 6
+ },
+ {
+  "id": 62,
+  "title": "You Don't Know JS",
+  "author": "Kyle Simpson",
+  "subject": "Web Technology",
+  "course": "MSc",
+  "image": "images/62.jpg",
+  "copies": 5
+ },
+ {
+  "id": 63,
+  "title": "JavaScript: The Good Parts",
+  "author": "Douglas Crockford",
+  "subject": "Web Technology",
+  "course": "MSc",
+  "image": "images/63.jpg",
+  "copies": 4
+ },
+ {
+  "id": 64,
+  "title": "Node.js in Action",
+  "author": "Mike Cantelon",
+  "subject": "Web Technology",
+  "course": "MSc",
+  "image": "images/64.jpg",
+  "copies": 3
+ },
+ {
+  "id": 65,
+  "title": "PHP and MySQL Web Development",
+  "author": "Luke Welling",
+  "subject": "Web Technology",
+  "course": "MCA",
+  "image": "images/65.jpg",
+  "copies": 6
+ },
+ {
+  "id": 66,
+  "title": "Software Engineering: A Practitioner's Approach",
+  "author": "Roger Pressman",
+  "subject": "Software Engineering",
+  "course": "MSc",
+  "image": "images/66.jpg",
+  "copies": 5
+ },
+ {
+  "id": 67,
+  "title": "Software Engineering",
+  "author": "Ian Sommerville",
+  "subject": "Software Engineering",
+  "course": "MCA",
+  "image": "images/67.jpg",
+  "copies": 4
+ },
+ {
+  "id": 68,
+  "title": "Fundamentals of Software Engineering",
+  "author": "Rajib Mall",
+  "subject": "Software Engineering",
+  "course": "MCA",
+  "image": "images/68.jpg",
+  "copies": 3
+ },
+ {
+  "id": 69,
+  "title": "Clean Code",
+  "author": "Robert C. Martin",
+  "subject": "Software Engineering",
+  "course": "MSc",
+  "image": "images/69.jpg",
+  "copies": 6
+ },
+ {
+  "id": 70,
+  "title": "Design Patterns",
+  "author": "Gamma, Helm, Johnson, Vlissides",
+  "subject": "Software Engineering",
+  "course": "MSc",
+  "image": "images/70.jpg",
+  "copies": 5
+ },
+ {
+  "id": 71,
+  "title": "Head First Design Patterns",
+  "author": "Eric Freeman",
+  "subject": "Software Engineering",
+  "course": "MCA",
+  "image": "images/71.jpg",
+  "copies": 4
+ },
+ {
+  "id": 72,
+  "title": "The Pragmatic Programmer",
+  "author": "Hunt, Thomas",
+  "subject": "Software Engineering",
+  "course": "MSc",
+  "image": "images/72.jpg",
+  "copies": 3
+ },
+ {
+  "id": 73,
+  "title": "Artificial Intelligence: A Modern Approach",
+  "author": "Russell, Norvig",
+  "subject": "Artificial Intelligence",
+  "course": "MSc",
+  "image": "images/73.jpg",
+  "copies": 6
+ },
+ {
+  "id": 74,
+  "title": "Artificial Intelligence",
+  "author": "Elaine Rich, Kevin Knight",
+  "subject": "Artificial Intelligence",
+  "course": "MCA",
+  "image": "images/74.jpg",
+  "copies": 5
+ },
+ {
+  "id": 75,
+  "title": "Machine Learning",
+  "author": "Tom Mitchell",
+  "subject": "Machine Learning",
+  "course": "MSc",
+  "image": "images/75.jpg",
+  "copies": 4
+ },
+ {
+  "id": 76,
+  "title": "Hands-On Machine Learning",
+  "author": "Aurelien Geron",
+  "subject": "Machine Learning",
+  "course": "MCA",
+  "image": "images/76.jpg",
+  "copies": 3
+ },
+ {
+  "id": 77,
+  "title": "Pattern Recognition and Machine Learning",
+  "author": "Christopher Bishop",
+  "subject": "Machine Learning",
+  "course": "MSc",
+  "image": "images/77.jpg",
+  "copies": 6
+ },
+ {
+  "id": 78,
+  "title": "Deep Learning",
+  "author": "Goodfellow, Bengio, Courville",
+  "subject": "Machine Learning",
+  "course": "MSc",
+  "image": "images/78.jpg",
+  "copies": 5
+ },
+ {
+  "id": 79,
+  "title": "Data Mining: Concepts and Techniques",
+  "author": "Han, Kamber, Pei",
+  "subject": "Data Mining",
+  "course": "MSc",
+  "image": "images/79.jpg",
+  "copies": 4
+ },
+ {
+  "id": 80,
+  "title": "Introduction to Data Mining",
+  "author": "Tan, Steinbach, Kumar",
+  "subject": "Data Mining",
+  "course": "MCA",
+  "image": "images/80.jpg",
+  "copies": 3
+ },
+ {
+  "id": 81,
+  "title": "Python for Data Analysis",
+  "author": "Wes McKinney",
+  "subject": "Data Science",
+  "course": "MCA",
+  "image": "images/81.jpg",
+  "copies": 6
+ },
+ {
+  "id": 82,
+  "title": "Data Science from Scratch",
+  "author": "Joel Grus",
+  "subject": "Data Science",
+  "course": "MCA",
+  "image": "images/82.jpg",
+  "copies": 5
+ },
+ {
+  "id": 83,
+  "title": "Big Data: Principles and Best Practices",
+  "author": "Nathan Marz",
+  "subject": "Big Data",
+  "course": "MSc",
+  "image": "images/83.jpg",
+  "copies": 4
+ },
+ {
+  "id": 84,
+  "title": "Hadoop: The Definitive Guide",
+  "author": "Tom White",
+  "subject": "Big Data",
+  "course": "MSc",
+  "image": "images/84.jpg",
+  "copies": 3
+ },
+ {
+  "id": 85,
+  "title": "Cloud Computing: Concepts, Technology and Architecture",
+  "author": "Thomas Erl",
+  "subject": "Cloud Computing",
+  "course": "MCA",
+  "image": "images/85.jpg",
+  "copies": 6
+ },
+ {
+  "id": 86,
+  "title": "Cloud Computing Bible",
+  "author": "Barrie Sosinsky",
+  "subject": "Cloud Computing",
+  "course": "MSc",
+  "image": "images/86.jpg",
+  "copies": 5
+ },
+ {
+  "id": 87,
+  "title": "Computer Organization and Architecture",
+  "author": "William Stallings",
+  "subject": "Computer Architecture",
+  "course": "MCA",
+  "image": "images/87.jpg",
+  "copies": 4
+ },
+ {
+  "id": 88,
+  "title": "Computer System Architecture",
+  "author": "Morris Mano",
+  "subject": "Computer Architecture",
+  "course": "MCA",
+  "image": "images/88.jpg",
+  "copies": 3
+ },
+ {
+  "id": 89,
+  "title": "Digital Logic and Computer Design",
+  "author": "Morris Mano",
+  "subject": "Computer Architecture",
+  "course": "MSc",
+  "image": "images/89.jpg",
+  "copies": 6
+ },
+ {
+  "id": 90,
+  "title": "Introduction to Automata Theory, Languages and Computation",
+  "author": "Hopcroft, Ullman",
+  "subject": "Theory of Computation",
+  "course": "MSc",
+  "image": "images/90.jpg",
+  "copies": 5
+ },
+ {
+  "id": 91,
+  "title": "Theory of Computer Science",
+  "author": "K. L. P. Mishra",
+  "subject": "Theory of Computation",
+  "course": "MCA",
+  "image": "images/91.jpg",
+  "copies": 4
+ },
+ {
+  "id": 92,
+  "title": "Compilers: Principles, Techniques and Tools",
+  "author": "Aho, Lam, Sethi, Ullman",
+  "subject": "Compiler Design",
+  "course": "MSc",
+  "image": "images/92.jpg",
+  "copies": 3
+ },
+ {
+  "id": 93,
+  "title": "Compiler Design",
+  "author": "Santanu Chattopadhyay",
+  "subject": "Compiler Design",
+  "course": "MCA",
+  "image": "images/93.jpg",
+  "copies": 6
+ },
+ {
+  "id": 94,
+  "title": "Android Programming: The Big Nerd Ranch Guide",
+  "author": "Phillips, Stewart",
+  "subject": "Mobile Development",
+  "course": "MCA",
+  "image": "images/94.jpg",
+  "copies": 5
+ },
+ {
+  "id": 95,
+  "title": "Head First Android Development",
+  "author": "Dawn Griffiths",
+  "subject": "Mobile Development",
+  "course": "MCA",
+  "image": "images/95.jpg",
+  "copies": 4
+ },
+ {
+  "id": 96,
+  "title": "Flutter in Action",
+  "author": "Eric Windmill",
+  "subject": "Mobile Development",
+  "course": "MSc",
+  "image": "images/96.jpg",
+  "copies": 3
+ },
+ {
+  "id": 97,
+  "title": "Discrete Mathematics and Its Applications",
+  "author": "Kenneth Rosen",
+  "subject": "Discrete Mathematics",
+  "course": "MCA",
+  "image": "images/97.jpg",
+  "copies": 6
+ },
+ {
+  "id": 98,
+  "title": "Discrete Mathematical Structures",
+  "author": "Kolman, Busby",
+  "subject": "Discrete Mathematics",
+  "course": "MSc",
+  "image": "images/98.jpg",
+  "copies": 5
+ },
+ {
+  "id": 99,
+  "title": "Computer Graphics",
+  "author": "Hearn, Baker",
+  "subject": "Computer Graphics",
+  "course": "MCA",
+  "image": "images/99.jpg",
+  "copies": 4
+ },
+ {
+  "id": 100,
+  "title": "Digital Image Processing",
+  "author": "Gonzalez, Woods",
+  "subject": "Image Processing",
+  "course": "MSc",
+  "image": "images/100.jpg",
+  "copies": 3
+ },
+ {
+  "id": 101,
+  "title": "Internet of Things: A Hands-On Approach",
+  "author": "Arshdeep Bahga",
+  "subject": "Internet of Things",
+  "course": "MCA",
+  "image": "images/101.jpg",
+  "copies": 6
+ },
+ {
+  "id": 102,
+  "title": "Blockchain Basics",
+  "author": "Daniel Drescher",
+  "subject": "Blockchain",
+  "course": "MSc",
+  "image": "images/102.jpg",
+  "copies": 5
+ },
+ {
+  "id": 103,
+  "title": "Mastering Bitcoin",
+  "author": "Andreas Antonopoulos",
+  "subject": "Blockchain",
+  "course": "MSc",
+  "image": "images/103.jpg",
+  "copies": 4
+ },
+ {
+  "id": 104,
+  "title": "Git Pro",
+  "author": "Scott Chacon",
+  "subject": "DevOps",
+  "course": "MCA",
+  "image": "images/104.jpg",
+  "copies": 3
+ },
+ {
+  "id": 105,
+  "title": "Docker Deep Dive",
+  "author": "Nigel Poulton",
+  "subject": "DevOps",
+  "course": "MCA",
+  "image": "images/105.jpg",
+  "copies": 6
+ },
+ {
+  "id": 106,
+  "title": "Learn Linux Shell Scripting",
+  "author": "Shiwang Kalkhanda",
+  "subject": "DevOps",
+  "course": "MCA",
+  "image": "images/106.jpg",
+  "copies": 5
+ },
+ {
+  "id": 107,
+  "title": "Object-Oriented Analysis and Design",
+  "author": "Grady Booch",
+  "subject": "Software Engineering",
+  "course": "MSc",
+  "image": "images/107.jpg",
+  "copies": 4
+ },
+ {
+  "id": 108,
+  "title": "UML Distilled",
+  "author": "Martin Fowler",
+  "subject": "Software Engineering",
+  "course": "MCA",
+  "image": "images/108.jpg",
+  "copies": 3
+ },
+ {
+  "id": 109,
+  "title": "Microservices Patterns",
+  "author": "Chris Richardson",
+  "subject": "Advanced Java",
+  "course": "MSc",
+  "image": "images/109.jpg",
+  "copies": 6
+ }
+]
